@@ -130,15 +130,18 @@ const rio = {
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yoshirmdn&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yoshirmdn&show_icons=true&count_private=true&hide_border=true&theme=default&rank_icon=github" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=yoshirmdn&layout=compact&hide_border=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoshirmdn&layout=compact&hide_border=true&theme=default" />
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
+  <img width="100%" src="./profile-summary-card-output/github/0-profile-details.svg" />
 </picture>
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img height="180" src="./profile-summary-card-output/github/3-stats.svg" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+  <img height="180" src="./profile-summary-card-output/github/2-most-commit-language.svg" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=yoshirmdn&theme=tokyonight&hide_border=true" />
@@ -148,12 +151,19 @@ const rio = {
 </div>
 
 <details>
-<summary><b>📈 Klik untuk lihat activity graph</b></summary>
+<summary><b>📈 Klik untuk lihat lebih banyak statistik</b></summary>
 <br/>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yoshirmdn&theme=tokyo-night&hide_border=true&area=true" />
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
+  <img height="180" src="./profile-summary-card-output/github/1-repos-per-language.svg" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/4-productive-time.svg" />
+  <img height="180" src="./profile-summary-card-output/github/4-productive-time.svg" />
+</picture>
+</div>
 </details>
-
-<br/>
 
 ## 🐍 Watch the snake eat my contributions
 
