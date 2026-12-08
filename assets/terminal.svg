@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330">
+  <style>
+    .win{fill:#1a1b27}
+    .bar{fill:#24283b}
+    .t{font-family:'Fira Code',Consolas,Monaco,monospace;font-size:15px}
+    .p{fill:#7aa2f7}
+    .c{fill:#c0caf5}
+    .o{fill:#9ece6a}
+    .y{fill:#e0af68}
+    .m{fill:#bb9af7}
+    .line{clip-path:inset(0 100% 0 0);animation:type .9s steps(40,end) forwards}
+    .out{opacity:0;animation:show .4s ease forwards}
+    @keyframes type{to{clip-path:inset(0 0 0 0)}}
+    @keyframes show{to{opacity:1}}
+    .cur{fill:#c0caf5;opacity:0;animation:show .1s forwards 9.6s,blink 1s step-end infinite 9.7s}
+    @keyframes blink{50%{opacity:0}}
+  </style>
+  <rect class="win" width="720" height="330" rx="12"/>
+  <rect class="bar" width="720" height="36" rx="12"/>
+  <rect class="bar" y="24" width="720" height="12"/>
+  <circle cx="22" cy="18" r="6" fill="#f7768e"/>
+  <circle cx="42" cy="18" r="6" fill="#e0af68"/>
+  <circle cx="62" cy="18" r="6" fill="#9ece6a"/>
+  <text x="360" y="23" text-anchor="middle" class="t" fill="#565f89" font-size="13">rio@yoshirmdn: ~</text>
+
+  <g class="t">
+    <text x="24" y="72" class="line" style="animation-delay:.3s"><tspan class="p">➜ ~ </tspan><tspan class="c">whoami</tspan></text>
+    <text x="24" y="96" class="out o" style="animation-delay:1.3s">Rio Ragil Ramdani — Full-Stack Developer 🇮🇩</text>
+
+    <text x="24" y="132" class="line" style="animation-delay:2s"><tspan class="p">➜ ~ </tspan><tspan class="c">cat stack.txt</tspan></text>
+    <text x="24" y="156" class="out y" style="animation-delay:3s">Laravel · Next.js · React · Kotlin · MySQL · MongoDB</text>
+
+    <text x="24" y="192" class="line" style="animation-delay:3.7s"><tspan class="p">➜ ~ </tspan><tspan class="c">ls ~/projects</tspan></text>
+    <text x="24" y="216" class="out m" style="animation-delay:4.7s">3d-portfolio/  photobooth/  web-games/  lms/  erp/</text>
+
+    <text x="24" y="252" class="line" style="animation-delay:5.4s"><tspan class="p">➜ ~ </tspan><tspan class="c">echo $STATUS</tspan></text>
+    <text x="24" y="276" class="out o" style="animation-delay:6.4s">Building cool stuff &amp; open to collaboration 🚀</text>
+
+    <text x="24" y="306" class="line" style="animation-delay:7.2s"><tspan class="p">➜ ~ </tspan></text>
+    <rect class="cur" x="68" y="293" width="9" height="17"/>
+  </g>
+</svg>
