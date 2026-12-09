@@ -122,45 +122,21 @@ Aku ngerjain banyak project sekaligus, mulai dari web interaktif yang playful sa
 
 <br/>
 
-## GitHub Analytics
+##GitHub Analytics
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
-  <img alt="Profile details" width="100%" src="./profile-summary-card-output/github/0-profile-details.svg" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/3-stats.svg" />
-  <img alt="GitHub stats" height="180" src="./profile-summary-card-output/github/3-stats.svg" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
-  <img alt="Most committed languages" height="180" src="./profile-summary-card-output/github/2-most-commit-language.svg" />
-</picture>
+<img alt="GitHub stats" height="180" src="https://github-readme-stats.vercel.app/api?username=yoshirmdn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+<img alt="Top languages" height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoshirmdn&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=yoshirmdn&theme=tokyonight&hide_border=true" />
   <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=yoshirmdn&theme=default&hide_border=true" />
 </picture>
 
-</div>
+<img alt="Contribution graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yoshirmdn&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=c0caf5&area=true" />
 
-<details>
-<summary><b>Klik untuk lihat lebih banyak statistik</b></summary>
-<br/>
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
-  <img alt="Repos per language" height="180" src="./profile-summary-card-output/github/1-repos-per-language.svg" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/4-productive-time.svg" />
-  <img alt="Productive time" height="180" src="./profile-summary-card-output/github/4-productive-time.svg" />
-</picture>
 </div>
-</details>
 
 <br/>
 
