@@ -23,13 +23,20 @@
 
 <br/>
 
+<!-- 3D wireframe scanner (generate with make_scanner.py -> assets/scanner.svg) -->
 <div align="center">
-  <img src="./assets/terminal.svg" width="90%" alt="Animated terminal: whoami, stack, projects, status" />
+  <img src="./assets/scanner.svg" width="100%" alt="Animated 3D wireframe being scanned" />
 </div>
 
 <br/>
 
-## About Me
+<div align="center">
+  <img src="./assets/terminal.svg" width="90%" alt="Animated terminal: whoami, stack, projects, status" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:7aa2f7,100:1a1b27&height=2" width="100%" alt="" />
+
+## 🧑‍💻 About Me
 
 ```ts
 const rio = {
@@ -37,8 +44,8 @@ const rio = {
   location: "Indonesia 🇮🇩",
   focus: ["Interactive Web", "3D Experiences", "Robust Backends"],
   philosophy: "lightweight yet powerful, distributed yet synchronized",
-  currentlyLearning: "something new every day ",
-  funFact: "I debug faster with coffee ",
+  currentlyLearning: "something new every day 🌱",
+  funFact: "I debug faster with coffee ☕",
 } as const;
 ```
 
@@ -48,37 +55,37 @@ Aku ngerjain banyak project sekaligus, mulai dari web interaktif yang playful sa
 <tr>
 <td width="50%" valign="top">
 
-### Yang biasa aku kerjain
+### 🎯 Yang biasa aku kerjain
 
-- **Interactive web & games**: tap-based game, animasi GSAP, instalasi interaktif
-- **3D web experience**: portfolio 3D, website VR/immersive
-- **Event apps**: photobooth + halaman hasil & download
-- **Educational tools**: LMS dengan panel admin & analitik
-- **Business systems**: ERP, inventory QR, company profile + API
+- 🎮 **Interactive web & games**: tap-based game, animasi GSAP, instalasi interaktif
+- 🌐 **3D web experience**: portfolio 3D, website VR/immersive
+- 📸 **Event apps**: photobooth + halaman hasil & download
+- 🎓 **Educational tools**: LMS dengan panel admin & analitik
+- 🏭 **Business systems**: ERP, inventory QR, company profile + API
 
 </td>
 <td width="50%" valign="top">
 
-### Kenapa kerja bareng aku?
+### 💼 Kenapa kerja bareng aku?
 
-- Terbiasa kolaborasi lintas fungsi di lingkungan **Agile**
-- Fokus ke performa web, data retrieval, dan workflow
-- Bisa pegang dari UI sampai database & deployment
-- Cepat adaptasi sama teknologi baru
+- 🤝 Terbiasa kolaborasi lintas fungsi di lingkungan **Agile**
+- ⚡ Fokus ke performa web, data retrieval, dan workflow
+- 🧩 Bisa pegang dari UI sampai database & deployment
+- 🌱 Cepat adaptasi sama teknologi baru
 
 </td>
 </tr>
 </table>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:bb9af7,100:1a1b27&height=2" width="100%" alt="" />
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
 <table>
 <tr>
-<td align="center" width="33%"><b> Frontend</b><br/><br/>
+<td align="center" width="33%"><b>🎨 Frontend</b><br/><br/>
 <a href="https://react.dev"><img alt="React" src="https://skillicons.dev/icons?i=react&theme=dark" /></a>
 <a href="https://nextjs.org"><img alt="Next.js" src="https://skillicons.dev/icons?i=nextjs&theme=dark" /></a>
 <a href="https://www.typescriptlang.org"><img alt="TypeScript" src="https://skillicons.dev/icons?i=ts&theme=dark" /></a><br/>
@@ -86,7 +93,7 @@ Aku ngerjain banyak project sekaligus, mulai dari web interaktif yang playful sa
 <a href="https://threejs.org"><img alt="Three.js" src="https://skillicons.dev/icons?i=threejs&theme=dark" /></a>
 <a href="https://getbootstrap.com"><img alt="Bootstrap" src="https://skillicons.dev/icons?i=bootstrap&theme=dark" /></a>
 </td>
-<td align="center" width="33%"><b> Backend</b><br/><br/>
+<td align="center" width="33%"><b>⚙️ Backend</b><br/><br/>
 <a href="https://laravel.com"><img alt="Laravel" src="https://skillicons.dev/icons?i=laravel&theme=dark" /></a>
 <a href="https://www.php.net"><img alt="PHP" src="https://skillicons.dev/icons?i=php&theme=dark" /></a>
 <a href="https://nodejs.org"><img alt="Node.js" src="https://skillicons.dev/icons?i=nodejs&theme=dark" /></a><br/>
@@ -94,7 +101,7 @@ Aku ngerjain banyak project sekaligus, mulai dari web interaktif yang playful sa
 <a href="https://kotlinlang.org"><img alt="Kotlin" src="https://skillicons.dev/icons?i=kotlin&theme=dark" /></a>
 <a href="https://unity.com"><img alt="Unity" src="https://skillicons.dev/icons?i=unity&theme=dark" /></a>
 </td>
-<td align="center" width="33%"><b> Data & Tools</b><br/><br/>
+<td align="center" width="33%"><b>🗄️ Data & Tools</b><br/><br/>
 <a href="https://www.mysql.com"><img alt="MySQL" src="https://skillicons.dev/icons?i=mysql&theme=dark" /></a>
 <a href="https://www.postgresql.org"><img alt="PostgreSQL" src="https://skillicons.dev/icons?i=postgres&theme=dark" /></a>
 <a href="https://www.mongodb.com"><img alt="MongoDB" src="https://skillicons.dev/icons?i=mongodb&theme=dark" /></a><br/>
@@ -105,13 +112,13 @@ Aku ngerjain banyak project sekaligus, mulai dari web interaktif yang playful sa
 </tr>
 </table>
 
-<sub> Klik ikon mana aja buat ke dokumentasinya</sub>
+<sub>👆 Klik ikon mana aja buat ke dokumentasinya</sub>
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:9ece6a,100:1a1b27&height=2" width="100%" alt="" />
 
-## Featured Projects
+## 🚀 Featured Projects
 
 | Project          | Apa itu                                                 | Stack                                               |
 | ---------------- | ------------------------------------------------------- | --------------------------------------------------- |
@@ -120,9 +127,9 @@ Aku ngerjain banyak project sekaligus, mulai dari web interaktif yang playful sa
 
 <sub>Sebagian project private / buat client, jadi nggak semuanya ada repo publiknya.</sub>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:e0af68,100:1a1b27&height=2" width="100%" alt="" />
 
-##GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -138,9 +145,9 @@ Aku ngerjain banyak project sekaligus, mulai dari web interaktif yang playful sa
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:f7768e,100:1a1b27&height=2" width="100%" alt="" />
 
-## Watch the snake eat my contributions
+## 🐍 Watch the snake eat my contributions
 
 <div align="center">
 <picture>
@@ -159,6 +166,6 @@ Punya ide project, mau kolaborasi, atau sekadar ngobrol soal web dev? Gas aja.
 
 <a href="https://linkedin.com/in/yoshirmdn"><img alt="Say hi on LinkedIn" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=9ECE6A&center=true&vCenter=true&width=420&lines=Punya+ide+project%3F+Yuk+ngobrol!;Click+here+to+say+hi+%F0%9F%91%8B" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:24283b,100:1a1b27&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:24283b,100:1a1b27&height=120&section=footer&animation=fadeIn" width="100%" alt="" />
 
 </div>
